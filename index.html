@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مقياس ييل-براون للوسواس القهري | جامعة المنوفية</title>
+
+  <!-- خطوط عربية وإنجليزية احترافية من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- أيقونات FontAwesome الاحترافية -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- ملف التنسيق الخاص بنا -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ١. الشريط العلوي الرسمي (الترويسة الأكاديمية + أدوات الإتاحة) -->
+  <header class="academic-header">
+    <div class="container header-content">
+      <!-- شعارات الجامعة والكليات -->
+      <div class="logos-bar">
+        <div class="logo-item">
+          <img src="HD2.jpg" alt="جامعة المنوفية" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="logo-fallback"><i class="fa-solid fa-landmark"></i></div>
+          <div class="logo-text">
+            <strong>جامعة المنوفية</strong>
+            <span>Menoufia University</span>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="logo-item">
+          <img src="HD1.jpg" alt="كلية التربية النوعية" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="logo-fallback"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="logo-text">
+            <strong>كلية التربية النوعية</strong>
+            <span>Faculty of Specific Education</span>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="logo-item">
+          <img src="HD3.jpg" alt="كلية الآداب" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="logo-fallback"><i class="fa-solid fa-book-open"></i></div>
+          <div class="logo-text">
+            <strong>كلية الآداب</strong>
+            <span>Faculty of Arts</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- أدوات الراحة البصرية وإتاحة الوصول (لا تظهر عند الطباعة) -->
+      <div class="accessibility-tools no-print">
+        <button type="button" id="font-decrease" title="تصغير الخط" aria-label="تصغير الخط">A-</button>
+        <button type="button" id="font-increase" title="تكبير الخط" aria-label="تكبير الخط">A+</button>
+        <button type="button" id="theme-toggle" title="الوضع الليلي / النهاري" aria-label="تبديل المظهر">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ٢. شريط تتبع الخطوات (Stepper) -->
+  <nav class="stepper-nav no-print" aria-label="مراحل التقييم">
+    <div class="container">
+      <ul class="stepper-list">
+        <li class="step active unlocked" data-step="0">
+          <span class="step-icon"><i class="fa-solid fa-file-lines"></i></span>
+          <span class="step-label">الغلاف</span>
+        </li>
+        <li class="step" data-step="1">
+          <span class="step-icon"><i class="fa-solid fa-user-check"></i></span>
+          <span class="step-label">بيانات الحالة</span>
+        </li>
+        <li class="step" data-step="2">
+          <span class="step-icon"><i class="fa-solid fa-list-check"></i></span>
+          <span class="step-label">بنود المقياس</span>
+        </li>
+        <li class="step" data-step="3">
+          <span class="step-icon"><i class="fa-solid fa-chart-pie"></i></span>
+          <span class="step-label">النتيجة والتقرير</span>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- المحتوى الرئيسي للتطبيق -->
+  <main class="container main-wrapper">
+
+    <!-- الشاشة (٠): الغلاف الأكاديمي -->
+    <section id="screen-cover" class="screen active-screen card">
+      <div class="badge-pill">
+        <i class="fa-solid fa-award"></i> تعاون أكاديمي مشترك • جامعة المنوفية
+      </div>
+
+      <div class="hero-icon">
+        <i class="fa-solid fa-brain"></i>
+      </div>
+
+      <h1 class="main-title">مقياس ييل-براون للوسواس القهري</h1>
+      <p class="en-subtitle">Yale-Brown Obsessive Compulsive Scale (Y-BOCS)</p>
+      <p class="hero-desc">
+        أداة تقييم إكلينيكية مقننة لقياس شدة الأعراض الوسواسية والأفعال القهرية بدقة وموضوعية.
+      </p>
+
+      <div class="author-box">
+        <span>إعداد المقياس الأصلي:</span>
+        <strong>د. واين جودمان وزملاؤه (Wayne K. Goodman et al., 1989)</strong>
+      </div>
+
+      <div class="credits-grid">
+        <div class="credit-card">
+          <div class="credit-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <div>
+            <span class="credit-role">تصميم وتطوير المنصة</span>
+            <h4>كلية التربية النوعية — قسم الحاسب الآلي</h4>
+            <p>تخصص تكنولوجيا التعليم لذوي الاحتياجات الخاصة</p>
+          </div>
+        </div>
+
+        <div class="credit-card">
+          <div class="credit-icon"><i class="fa-solid fa-user-doctor"></i></div>
+          <div>
+            <span class="credit-role">موجه الي</span>
+            <h4>كلية الآداب — قسم علم النفس</h4>
+            <p>التقييم النفسي والإكلينيكي</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="meta-info-bar">
+        <span><i class="fa-regular fa-circle-question"></i> 10 بنود مقننة</span>
+        <span><i class="fa-regular fa-clock"></i> 5 - 10 دقائق</span>
+        <span><i class="fa-solid fa-language"></i> تقرير إكلينيكي رسمي (عربي / إنجليزي)</span>
+      </div>
+
+      <div class="actions-center">
+        <button type="button" id="btn-start-session" class="btn btn-primary btn-lg">
+          <span>ابدأ الجلسة / تسجيل بيانات الحالة</span>
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <button type="button" id="btn-resume-session" class="btn btn-outline hidden">
+          <i class="fa-solid fa-rotate-right"></i> استكمال الجلسة السابقة المحفوظة
+        </button>
+      </div>
+
+      <p class="privacy-note">
+        <i class="fa-solid fa-shield-halved"></i> خصوصية الحالة أولاً — يمكنك استخدام كود تعريفي بدلًا من الاسم الحقيقي.
+      </p>
+    </section>
+
+    <!-- الشاشة (١): بيانات الحالة والجلسة -->
+    <section id="screen-patient" class="screen card">
+      <div class="section-header">
+        <span class="step-badge">الخطوة الأولى</span>
+        <h2>بيانات الحالة والجلسة</h2>
+        <p>أدخل البيانات الأساسية لإعداد التقرير الإكلينيكي الرسمي</p>
+      </div>
+
+      <form id="patient-form" class="patient-form">
+        <div class="form-group">
+          <label for="patient-name">اسم المفحوص أو الكود التعريفي <span class="required">*</span></label>
+          <div class="input-with-icon">
+            <i class="fa-regular fa-user"></i>
+            <input type="text" id="patient-name" placeholder="مثال: حالة رقم 104 أو الاسم" required />
+          </div>
+          <small class="hint">يُفضل استخدام كود تعريفي للحفاظ على سرية بيانات الحالة.</small>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="file-number">رقم الملف / الجلسة <span class="required">*</span></label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-hashtag"></i>
+              <input type="text" id="file-number" placeholder="أدخل رقم الملف" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="patient-age">العمر (اختياري)</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-calendar-day"></i>
+              <input type="number" id="patient-age" min="5" max="110" placeholder="بالسنوات" />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="patient-gender">النوع (اختياري)</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-venus-mars"></i>
+              <select id="patient-gender">
+                <option value="غير محدد / Not specified">غير محدد</option>
+                <option value="ذكر / Male">ذكر</option>
+                <option value="أنثى / Female">أنثى</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="session-date">تاريخ تطبيق المقياس</label>
+            <div class="input-with-icon">
+              <i class="fa-regular fa-calendar"></i>
+              <input type="date" id="session-date" required />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="examiner-name">الأخصائي القائم بالفحص (اختياري)</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-user-doctor"></i>
+              <input type="text" id="examiner-name" placeholder="اسم الأخصائي الفاحص" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="referred-by">الجهة الموجهة (اختياري)</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-hospital"></i>
+              <input type="text" id="referred-by" value="عيادة / قسم علم النفس" />
+            </div>
+          </div>
+        </div>
+
+        <div class="security-banner">
+          <i class="fa-solid fa-lock"></i>
+          <span>تُعالج هذه البيانات محليًا على جهازك فقط لإصدار التقرير، ولا يتم إرسالها لأي خادم خارجي.</span>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" id="btn-back-to-cover" class="btn btn-secondary">
+            <i class="fa-solid fa-arrow-right"></i> السابق
+          </button>
+          <button type="submit" class="btn btn-primary">
+            <span>بدء تطبيق المقياس</span>
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- الشاشة (٢): بنود المقياس التفاعلية -->
+    <section id="screen-quiz" class="screen card">
+      <div class="quiz-top-bar">
+        <span id="section-tag" class="section-tag">القسم الأول: الأفكار الوسواسية</span>
+        <span id="question-counter" class="question-counter">السؤال 1 من 10</span>
+      </div>
+
+      <!-- شريط التقدم -->
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill" style="width: 10%;"></div>
+      </div>
+
+      <div class="instruction-box">
+        <i class="fa-solid fa-circle-info"></i>
+        <span>رجاءً اختر العبارة التي توضح معدل حدوث العرض خلال <strong>السبعة أيام الماضية</strong> بما فيها وقت الجلسة.</span>
+      </div>
+
+      <!-- رأس السؤال -->
+      <div class="question-header">
+        <div class="q-title-wrap">
+          <span id="q-number-badge" class="q-number-badge">01</span>
+          <h2 id="question-title">مقدار الوقت الذي تستغرقه الأفكار الوسواسية</h2>
+        </div>
+      </div>
+
+      <!-- قائمة الاختيارات (تُملأ ديناميكيًا عبر JavaScript) -->
+      <div id="options-container" class="options-list" role="radiogroup"></div>
+
+      <div class="quiz-footer">
+        <button type="button" id="btn-prev-q" class="btn btn-secondary">
+          <i class="fa-solid fa-arrow-right"></i> السابق
+        </button>
+
+        <span class="keyboard-hint">تلميح: يمكنك الاختيار بالأرقام (0-4) والانتقال بـ Enter</span>
+
+        <button type="button" id="btn-next-q" class="btn btn-primary" disabled>
+          <span id="next-btn-text">التالي</span>
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- الشاشة (٣): النتيجة والتقرير النهائي -->
+    <section id="screen-report" class="screen">
+      <!-- أزرار التحكم بالتقرير (تختفي عند الطباعة) -->
+      <div class="report-toolbar no-print">
+        <button type="button" id="btn-review-answers" class="btn btn-secondary">
+          <i class="fa-solid fa-pen-to-square"></i> مراجعة أو تعديل الإجابات
+        </button>
+        <button type="button" id="btn-print-report" class="btn btn-primary">
+          <i class="fa-solid fa-print"></i> طباعة التقرير / حفظ كـ PDF
+        </button>
+      </div>
+
+      <!-- ورقة التقرير الإكلينيكي الرسمية -->
+      <div class="report-paper card clinical-report-sheet" id="printable-report">
+        <!-- ترويسة التقرير الرسمية -->
+        <div class="clinical-doc-header">
+          <div class="clinical-univ-info">
+            <strong>جامعة المنوفية</strong>
+            <span>كلية التربية النوعية - قسم الحاسب الآلي لذوي الاحتياجات الخاصة</span>
+            <span>بالتعاون مع كلية الآداب - قسم علم النفس</span>
+          </div>
+          <div class="clinical-session-tag">
+            <span>رقم الجلسة / الملف:</span>
+            <strong id="rep-session-code">—</strong>
+          </div>
+        </div>
+
+        <div class="clinical-main-banner">
+          <h2>تقرير طبي إكلينيكي لتحديد شدة الحالة النفسية (مقياس ييل-براون للوسواس القهري - Y-BOCS)</h2>
+          <p dir="ltr">Clinical Psychological Assessment Report - Yale-Brown Obsessive Compulsive Scale</p>
+        </div>
+
+        <!-- جدول بيانات المفحوص والجلسة -->
+        <table class="clinical-info-table">
+          <tbody>
+            <tr>
+              <th>اسم المفحوص / الكود:</th>
+              <td id="rep-name">—</td>
+              <th>العمر / النوع:</th>
+              <td id="rep-age-gender">—</td>
+              <th>تاريخ التطبيق:</th>
+              <td id="rep-date">—</td>
+            </tr>
+            <tr>
+              <th>الأخصائي القائم بالفحص:</th>
+              <td id="rep-examiner">—</td>
+              <th>مدة التطبيق:</th>
+              <td id="rep-duration">—</td>
+              <th>الجهة الموجهة:</th>
+              <td id="rep-referred">—</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- أولاً: ملخص النتائج السيكومترية وتوزيع الأبعاد -->
+        <div class="clinical-section">
+          <h3 class="clinical-sec-title">أولاً: ملخص النتائج السيكومترية وتوزيع الأبعاد (Psychometric Summary)</h3>
+          <table class="clinical-summary-table">
+            <thead>
+              <tr>
+                <th>الدرجة الكلية الخام</th>
+                <th>التصنيف التشخيصي (عربي / English)</th>
+                <th>الأفكار الوسواسية (1-5)</th>
+                <th>الأفعال القهرية (6-10)</th>
+                <th>البُعد الأعلى تأثيراً</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="highlight-score"><strong id="rep-total-score">0 / 40</strong></td>
+                <td><strong id="rep-severity-badge">—</strong></td>
+                <td><strong id="rep-obs-score">0 / 20</strong></td>
+                <td><strong id="rep-comp-score">0 / 20</strong></td>
+                <td><strong id="rep-top-dim">—</strong></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- شريط التدرج التشخيصي البصري -->
+          <div class="severity-scale-box" style="margin-top: 10px; margin-bottom: 0;">
+            <div class="scale-labels">
+              <span>طبيعي (0-7)</span>
+              <span>خفيف (8-15)</span>
+              <span>متوسط (16-23)</span>
+              <span>شديد (24-31)</span>
+              <span>شديد جدًا (32-40)</span>
+            </div>
+            <div class="scale-bar-segments">
+              <div class="seg seg-0"></div>
+              <div class="seg seg-1"></div>
+              <div class="seg seg-2"></div>
+              <div class="seg seg-3"></div>
+              <div class="seg seg-4"></div>
+              <div id="scale-pointer" class="scale-pointer" style="right: 0%;">▲</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ثانياً: نتائج الفحص النفسي والنمط الإكلينيكي للحالة -->
+        <div class="clinical-section">
+          <h3 class="clinical-sec-title">ثانياً: نتائج الفحص النفسي والنمط الإكلينيكي للحالة</h3>
+          <div class="clinical-box-content">
+            <p class="clinical-pattern-line">
+              <strong>النمط الإكلينيكي العام:</strong> <span id="rep-pattern">—</span>
+            </p>
+            <p class="sub-label">بفحص الحالة تبين وجود المؤشرات والأعراض البارزة التالية (البنود المرتفعة):</p>
+            <ul id="rep-prominent-symptoms" class="clinical-bullets"></ul>
+            <p class="sub-label" style="margin-top: 8px;"><strong>نقاط القوة ومجالات الاستقرار النفسي للمفحوص:</strong></p>
+            <p id="rep-strengths" class="clinical-text-muted">—</p>
+          </div>
+        </div>
+
+        <!-- ثالثاً: ملخص الرأي الإكلينيكي وتنبيهات الأمان -->
+        <div class="clinical-section">
+          <h3 class="clinical-sec-title">ثالثاً: ملخص الرأي الإكلينيكي وتنبيهات الأمان (Clinical Opinion & Safety)</h3>
+          <div class="clinical-opinion-box">
+            <div id="rep-summary-ar" class="opinion-ar"></div>
+            <div id="rep-safety-flags" class="safety-flags-box"></div>
+            <div id="rep-summary-en" class="opinion-en" dir="ltr"></div>
+          </div>
+        </div>
+
+        <!-- رابعاً: جدول تفاصيل البنود العشرة -->
+        <div class="clinical-section">
+          <h3 class="clinical-sec-title">رابعاً: سجل الاستجابات التفصيلي لبنود المقياس (Item-by-Item Record)</h3>
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th style="width: 40px;">#</th>
+                <th>البند / Item</th>
+                <th>الاستجابة المختارة</th>
+                <th style="width: 75px;">الدرجة</th>
+              </tr>
+            </thead>
+            <tbody id="rep-items-tbody"></tbody>
+          </table>
+        </div>
+
+        <!-- جدول الاعتماد والتوقيعات -->
+        <div class="clinical-section">
+          <table class="signatures-table">
+            <thead>
+              <tr>
+                <th style="width: 40px;">م</th>
+                <th>الصفة الإكلينيكية / الأكاديمية</th>
+                <th>الجهة</th>
+                <th>الاسم</th>
+                <th style="width: 150px;">التوقيع</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>الأخصائي الفاحص المطبق للمقياس</td>
+                <td>قسم علم النفس</td>
+                <td id="sig-examiner-name">—</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>المشرف الأكاديمي / الإكلينيكي</td>
+                <td>كلية الآداب / التربية النوعية</td>
+                <td></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- تذييل التقرير الرسمي -->
+        <div class="clinical-report-footer">
+          <span>يعتمد هذا التقرير للأغراض التشخيصية والبحثية بسرية تامة.</span>
+          <span>تاريخ الإصدار: <strong id="rep-issue-date">—</strong></span>
+        </div>
+      </div>
+
+      <!-- زر بدء جلسة جديدة -->
+      <div class="actions-center no-print" style="margin-top: 24px;">
+        <button type="button" id="btn-new-session" class="btn btn-outline">
+          <i class="fa-solid fa-plus"></i> بدء جلسة جديدة لحالة أخرى
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- تذييل الصفحة -->
+  <footer class="main-footer no-print">
+    <div class="container">
+      <p>جامعة المنوفية — إهداء مقدم من: كلية التربية النوعية الي كلية الآداب • Y-BOCS (Goodman et al., 1989)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
